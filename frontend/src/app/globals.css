@@ -22,7 +22,7 @@ html.lenis body {
 }
 
 html {
-  scroll-behavior: auto !important;
+  scroll-behavior: smooth !important;
 }
 
 .lenis.lenis-smooth {
@@ -729,4 +729,46 @@ main.sphere-main {
 
 .edge-fade--bottom {
   bottom: 0;
+}
+
+
+/* Normal system cursor */
+html,
+body,
+body * {
+  cursor: auto;
+}
+
+/* Interactive links and buttons */
+a,
+button,
+[role="button"] {
+  cursor: pointer;
+}
+
+/* Depth text interaction */
+.depth-text {
+  cursor: default;
+  pointer-events: auto;
+}
+
+.depth-text__stage {
+  will-change: transform;
+  transform-style: preserve-3d;
+}
+
+/* Smooth text interaction */
+.depth-text__face,
+.depth-text__layer {
+  transition: text-shadow 0.25s ease;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .depth-text__stage,
+  .depth-text__face,
+  .depth-text__layer {
+    transition: none !important;
+    animation: none !important;
+  }
 }

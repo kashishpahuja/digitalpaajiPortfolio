@@ -27,6 +27,11 @@ const projectDataMap = {
     coverImage: "/Images/portfolio/ai/cover.gif",
     // Embedded full gallery collection matching your AiVideo requirements
     gallery: [
+
+       {type:"video",url:"https://www.youtube.com/embed/Gmmd-NuLJRE",thumb:"aibee.webp"},
+      {type:"video",url:"https://www.youtube.com/embed/tnJg3qXue0o",thumb:"airishi.webp"},     
+     
+
        {type:"video",url:"https://www.youtube.com/embed/-AQWahFlMNo",thumb:"ns.webp"},
       {type:"video",url:"https://www.youtube.com/embed/fjmf_U3H79Q",thumb:"dafkahwa.webp"},  
       {type:"video",url:"https://www.youtube.com/embed/lsEfSeWs8GA", thumb:"dafelaveda.webp"},

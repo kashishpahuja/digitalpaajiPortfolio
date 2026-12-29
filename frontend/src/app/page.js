@@ -6,6 +6,10 @@ import FeaturedProjects from '../components/FeaturedProjects';
 import Footer from '@/components/Footer';
 import Gallary from '@/components/Dome';
 import CustomCursor from "../components/CustomCursor";
+import AboutSection from '@/components/AboutSection';
+import CircularCarousel from '@/components/CircularCarousel';
+import FlexCarousel from '@/components/FlexCarousel';
+import Ferrofluid from '@/components/Ferrofluid';
 
 export default function Home() {
   const [darkTheme, setDarkTheme] = useState(false);
@@ -20,6 +24,8 @@ export default function Home() {
     >
       {/* Use this only if the page needs its own themed cursor */}
       <CustomCursor darkTheme={darkTheme} />
+
+{/* <FlexCarousel/> */}
 
       <Hero
         darkTheme={darkTheme}

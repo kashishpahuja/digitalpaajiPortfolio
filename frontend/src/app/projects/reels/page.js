@@ -28,8 +28,20 @@ if (typeof window !== "undefined") {
     coverImage:"/Images/portfolio/reels/cover.gif",
       gallery: [
 
+      {type:"video",url:"https://www.youtube.com/embed/n-gXpg57OME", thumb:"parth.webp"}, //parth
+  {type:"video",url:"https://www.youtube.com/embed/dHiqLu5AVpg",thumb:"kc2.webp"},   //kc2
+      {type:"video",url:"https://www.youtube.com/embed/9cGq2mlhlmc", thumb:"komal.webp"},  //daf komal
+      {type:"video",url:"https://www.youtube.com/embed/FMAGBt5KIF8",thumb:"dafhimanshu.webp"},    //daf himanshu
+      {type:"video",url:"https://www.youtube.com/embed/6i8T-bvu6yg",thumb:"kahumbo.webp"},      //kahumbo
+      {type:"video",url:"https://www.youtube.com/embed/8a8yX9ooqwY",thumb:"megnut.webp"},    //megnut
+        {type:"video",url:"https://www.youtube.com/embed/kZIpFBu0P6E",thumb:"drinder.webp"},  //dr inder
+      {type:"video",url:"https://www.youtube.com/embed/YF6nattivIE", thumb:"kc1.webp"},     //kc
+
+     
 
        
+
+      
       {type:"video",url:"https://www.youtube.com/embed/H-tSTgWOYiY", thumb:"mc1.webp"},
             {type:"video",url:"https://www.youtube.com/embed/xYAO_W4Y1BI",thumb:"ibnta8.webp"},    
       // {type:"video",url:"https://www.youtube.com/embed/oxwJNsLFvls",thumb:"ptiala.webp"},      

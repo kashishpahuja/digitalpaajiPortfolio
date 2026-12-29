@@ -25,7 +25,29 @@ const presentationProjectData = {
   description: 'Designed for high-stakes investor keynotes, this piece utilizes minimal typography styling, rhythm-driven editing, and depth-based camera choreography to turn technical data into a compelling brand journey.',
   coverImage:  "/Images/video.webp",
   gallery: [
+   {
+      type: "video",
+      url: "https://www.youtube.com/embed/KBzjurDzplQ",
+      thumb: "shudyam.webp",
+      // shudyam
+    },
+    {
+      type: "video",
+      url: "https://www.youtube.com/embed/n9XTrfolrpc",
+      thumb: "dua.webp",
+      // dua
+    },{
+      type: "video",
+      url: "https://www.youtube.com/embed/v02EgbZiQdE",
+      // mtat
+      thumb: "mtat.webp",
+    },
     
+
+
+
+
+
     {
       type: "video",
       url: "https://www.youtube.com/embed/QzXLG6FpSh0",

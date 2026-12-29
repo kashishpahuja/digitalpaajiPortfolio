@@ -188,6 +188,11 @@ export default function Hero({ darkTheme, setDarkTheme }) {
     </div>
   );
 }
+
+
+
+
+
 // 'use client';
 // import React, { useState } from 'react';
 // import DepthText from './DepthText';
