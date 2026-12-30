@@ -27,6 +27,10 @@ const projectDataMap = {
         description: 'Reimagining corporate digital presence and interactive workflows. Each project explores deep information architecture, fluid layout design, and user-centric flows that transform complex requirements into intuitive digital products.',
         coverImage: "/Images/website.webp",
         gallery: [
+                  { thumb: "/Images/portfolio/website/propertycover.webp", full: "/Images/portfolio/website/m4c.pdf", type: "pdf", title: "Manjit4Caledon Portfolio Website", description: "Comprehensive campaign web presence featuring voter engagement flows, policy highlights, and responsive accessibility." },
+            { thumb: "/Images/portfolio/website/tjcover.webp", full: "/Images/shudyam.pdf", type: "pdf", title: "Brass Utensils Platform", description: "E-commerce catalog and heritage showcase highlighting artisan craftsmanship with clean editorial layouts." },
+           
+
             { thumb: "/Images/portfolio/website/manjit.webp", full: "/Images/portfolio/website/m4c.pdf", type: "pdf", title: "Manjit4Caledon Portfolio Website", description: "Comprehensive campaign web presence featuring voter engagement flows, policy highlights, and responsive accessibility." },
             { thumb: "/Images/portfolio/website/shudyam3.webp", full: "/Images/shudyam.pdf", type: "pdf", title: "Brass Utensils Platform", description: "E-commerce catalog and heritage showcase highlighting artisan craftsmanship with clean editorial layouts." },
             { thumb: "/Images/portfolio/website/daf1.webp", full: "/Images/daf.pdf", type: "pdf", title: "Dr. Aulakh Foods Ecom Platform", description: "Robust product distribution platform showcasing healthy food alternatives with high-conversion landing pages." },

@@ -27,41 +27,29 @@ if (typeof window !== "undefined") {
     description: 'An experimental study in fluid dynamics and ferrofluid behavior. We created custom procedural shaders in WebGL and rendered photorealistic 3D compositions for digital installations.',
     coverImage:"/Images/portfolio/reels/cover.gif",
       gallery: [
-
       {type:"video",url:"https://www.youtube.com/embed/n-gXpg57OME", thumb:"parth.webp"}, //parth
-  {type:"video",url:"https://www.youtube.com/embed/dHiqLu5AVpg",thumb:"kc2.webp"},   //kc2
+      {type:"video",url:"https://www.youtube.com/embed/dHiqLu5AVpg",thumb:"kc2.webp"},   //kc2
       {type:"video",url:"https://www.youtube.com/embed/9cGq2mlhlmc", thumb:"komal.webp"},  //daf komal
       {type:"video",url:"https://www.youtube.com/embed/FMAGBt5KIF8",thumb:"dafhimanshu.webp"},    //daf himanshu
       {type:"video",url:"https://www.youtube.com/embed/6i8T-bvu6yg",thumb:"kahumbo.webp"},      //kahumbo
       {type:"video",url:"https://www.youtube.com/embed/8a8yX9ooqwY",thumb:"megnut.webp"},    //megnut
-        {type:"video",url:"https://www.youtube.com/embed/kZIpFBu0P6E",thumb:"drinder.webp"},  //dr inder
-      {type:"video",url:"https://www.youtube.com/embed/YF6nattivIE", thumb:"kc1.webp"},     //kc
-
-     
-
-       
-
-      
+      {type:"video",url:"https://www.youtube.com/embed/kZIpFBu0P6E",thumb:"drinder.webp"},  //dr inder
+      {type:"video",url:"https://www.youtube.com/embed/YF6nattivIE", thumb:"kc1.webp"},     //kc      
       {type:"video",url:"https://www.youtube.com/embed/H-tSTgWOYiY", thumb:"mc1.webp"},
-            {type:"video",url:"https://www.youtube.com/embed/xYAO_W4Y1BI",thumb:"ibnta8.webp"},    
+      {type:"video",url:"https://www.youtube.com/embed/xYAO_W4Y1BI",thumb:"ibnta8.webp"},    
       // {type:"video",url:"https://www.youtube.com/embed/oxwJNsLFvls",thumb:"ptiala.webp"},      
-     
       {type:"video",url:"https://www.youtube.com/embed/6vqO1z3BOcg", thumb:"ibnta.webp"},
       // {type:"video",url:"https://www.youtube.com/embed/QzXLG6FpSh0",thumb:".webp"},    
-      
-
-{type:"video",url:"https://www.youtube.com/embed/nEGVw70Lkis",thumb:"jaggi.webp"},
+      {type:"video",url:"https://www.youtube.com/embed/nEGVw70Lkis",thumb:"jaggi.webp"},
       {type:"video",url:"https://www.youtube.com/embed/3ioY4o-LJ4g",thumb:"mc.webp"},  
       {type:"video",url:"https://www.youtube.com/embed/UuRVpBeND_U", thumb:"jaggisweets.webp"},
       {type:"video",url:"https://www.youtube.com/embed/pyZyuFjdcNg",thumb:"jaggirainyday.webp"},    
       {type:"video",url:"https://www.youtube.com/embed/ml95WNPezWI",thumb:"ptiala.webp"},      
       {type:"video",url:"https://www.youtube.com/embed/5mmXiAtO3IU",thumb:"paneer.webp"},    
       {type:"video",url:"https://www.youtube.com/embed/f86TzvA_mm4", thumb:"jaggiwedding.webp"},
-      
-
-
-       {type:"video",url:"https://www.youtube.com/embed/nYAJt1d3c5o",thumb:"ibanta.webp"},
+      {type:"video",url:"https://www.youtube.com/embed/nYAJt1d3c5o",thumb:"ibanta.webp"},
       {type:"video",url:"https://www.youtube.com/embed/bsfo-w8SMMI",thumb:"gr.webp"},  
+
 //       {type:"video",url:"https://www.youtube.com/embed/v2uIoeTJ7ho", thumb:"invite1.webp"},
 //       {type:"video",url:"https://www.youtube.com/embed/qS6ln_Z3PPA",thumb:"invite2.webp"},
 //       {type:"video",url:"https://www.youtube.com/embed/ZEu6TWNDZFE",thumb:"invite3.webp"},
@@ -77,6 +65,7 @@ if (typeof window !== "undefined") {
 //       {type:"video",url:"https://www.youtube.com/embed/CbKtunhurCg",thumb:"oasis2.webp"},
 //       {type:"video",url:"https://www.youtube.com/embed/L9a9YsVXJho",thumb:"electronic1.webp"},
 //       {type:"video",url:"https://www.youtube.com/embed/v23XZlcVXvI",thumb:"electronic2.webp"}, 
+
 ]
    },
 
