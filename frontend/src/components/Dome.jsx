@@ -567,8 +567,14 @@ function DomeGallery({
       const originalImg = overlay.querySelector('img');
       if (originalImg) {
         const img = originalImg.cloneNode();
-        img.style.cssText = 'width:100%;height:100%;object-fit:cover;';
-        animatingOverlay.appendChild(img);
+       img.style.cssText = `
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+`;
+ animatingOverlay.appendChild(img);
       }
       overlay.remove();
       rootRef.current.appendChild(animatingOverlay);
@@ -682,6 +688,13 @@ function DomeGallery({
       const rawSrc = parent.dataset.src || el.querySelector('img')?.src || '';
       const img = document.createElement('img');
       img.src = rawSrc;
+      img.style.cssText = `
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: center;
+        display: block;
+      `;
       overlay.appendChild(img);
       viewerRef.current.appendChild(overlay);
       const tx0 = tileR.left - frameR.left;
