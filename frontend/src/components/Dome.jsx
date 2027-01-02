@@ -25,7 +25,31 @@ const projectDataMap = {
       {
         name: 'All',
         items: [
-          { type: "image", url: "/Images/work/1.gif", alt: "All Item 1", title: "All Item 1" },
+                { type: "image", url: "/Images/portfolio/graphic/food/coffee.webp", alt: "All Item 1", title: "All Item 1" },
+          { type: "image", url: "/Images/portfolio/graphic/product/daf.webp", alt: "Restaurant GIF", title: "Restaurant GIF" },
+          { type: "image", url: "/Images/portfolio/graphic/product/daf0.webp", alt: "Restaurant 0", title: "Restaurant 0" },
+
+          { type: "image", url: "/Images/portfolio/graphic/product/mc.webp", alt: "All Item 1", title: "All Item 1" },
+          { type: "image", url: "/Images/portfolio/graphic/restraurant/mc.webp", alt: "Restaurant GIF", title: "Restaurant GIF" },
+          { type: "image", url: "/Images/portfolio/graphic/restraurant/mc1.webp", alt: "Restaurant 0", title: "Restaurant 0" },
+          { type: "image", url: "/Images/portfolio/graphic/restraurant/megnut.webp", alt: "All Item 1", title: "All Item 1" },
+          { type: "image", url: "/Images/portfolio/graphic/restraurant/kc.webp", alt: "Restaurant GIF", title: "Restaurant GIF" },
+          { type: "image", url: "/Images/portfolio/graphic/restraurant/kc1.webp", alt: "Restaurant 0", title: "Restaurant 0" },
+          { type: "image", url: "/Images/portfolio/graphic/restraurant/kc2.webp", alt: "All Item 1", title: "All Item 1" },
+          { type: "image", url: "/Images/portfolio/graphic/restraurant/kc3.webp", alt: "Restaurant GIF", title: "Restaurant GIF" },
+          { type: "image", url: "/Images/portfolio/graphic/restraurant/jaggi.webp", alt: "Restaurant 0", title: "Restaurant 0" },
+          { type: "image", url: "/Images/portfolio/graphic/product/ibanta.webp", alt: "Restaurant 0", title: "Restaurant 0" },
+          { type: "image", url: "/Images/portfolio/graphic/product/ibanta1.webp", alt: "All Item 1", title: "All Item 1" },
+          { type: "image", url: "/Images/portfolio/graphic/product/jaggi1.webp", alt: "Restaurant GIF", title: "Restaurant GIF" },
+          { type: "image", url: "/Images/portfolio/graphic/product/jaggi2.webp", alt: "Restaurant 0", title: "Restaurant 0" },
+          { type: "image", url: "/Images/portfolio/graphic/restraurant/gr.webp", alt: "All Item 1", title: "All Item 1" },
+          { type: "image", url: "/Images/portfolio/graphic/restraurant/gr1.webp", alt: "Restaurant GIF", title: "Restaurant GIF" },
+          { type: "image", url: "/Images/portfolio/graphic/restraurant/gr2.webp", alt: "Restaurant 0", title: "Restaurant 0" },
+
+
+
+
+          // { type: "image", url: "/Images/work/1.gif", alt: "All Item 1", title: "All Item 1" },
           { type: "image", url: "/Images/portfolio/graphic/restraurant/1.gif", alt: "Restaurant GIF", title: "Restaurant GIF" },
           { type: "image", url: "/Images/portfolio/graphic/restraurant/0.webp", alt: "Restaurant 0", title: "Restaurant 0" },
           { type: "image", url: "/Images/portfolio/graphic/restraurant/18.webp", alt: "Restaurant 18", title: "Restaurant 18" },
@@ -265,9 +289,9 @@ const projectDataMap = {
         ]
       }
     ],
-    gallery: [
-      { type: "image", url: "/Images/work/1.gif", alt: "Gallery Item 1", title: "Gallery Item 1" }
-    ]
+    // gallery: [
+    //   { type: "image", url: "/Images/work/1.gif", alt: "Gallery Item 1", title: "Gallery Item 1" }
+    // ]
   }
 };
 
